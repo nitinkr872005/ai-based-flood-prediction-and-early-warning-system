@@ -2,8 +2,7 @@
 
 Final-year B.Tech project. Predicts the probability of a flood in the next 24 hours (and 2-3 days) from rainfall,
 soil moisture, weather and river-flow data, forecasts next-day river flow, and converts predictions into four-level
-risk alerts shown in a Streamlit dashboard. The research paper is generated from the results automatically.
-
+risk alerts shown in a Streamlit dashboard. 
 ## One-command run
 ```
 pip install -r requirements.txt
