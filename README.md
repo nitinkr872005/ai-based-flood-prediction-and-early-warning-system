@@ -69,9 +69,4 @@ outputs/               metrics (CSV/JSON) and figures
 * The LSTM needs TensorFlow, which may not support the newest Python versions (e.g. 3.13/3.14). If it is missing, `train.py` skips the LSTM and the paper text adapts; to include it, create a Python 3.11 or 3.12 environment (`conda create -n flood python=3.12`).
 * On a Mac, XGBoost may need `brew install libomp`.
 
-## Before you submit
-* Fill the yellow placeholders in the paper (author names, guide) and add 5-10 papers you actually read to Related Work.
-* Verify all references. Mosavi 2018, Kratzert 2018, Saito 2015 and Harrigan 2020 were checked against the publishers' pages;
-  Breiman 2001, Friedman 2001, Chen & Guestrin 2016, Hochreiter 1997, Hersbach 2020 and Pedregosa 2011 are standard citations
-  but were not individually looked up.
-* Be ready to explain the persistence baseline and the confidence intervals; they are the honest core of the evaluation.
+
